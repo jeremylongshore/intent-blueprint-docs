@@ -18,7 +18,7 @@
     "clean": "rm -rf dist"
   },
   "dependencies": {
-    "resend": "^4.0.0"
+    "resend": "^6.51.1"
   },
   "devDependencies": {
     "@types/node": "^22.0.0",
